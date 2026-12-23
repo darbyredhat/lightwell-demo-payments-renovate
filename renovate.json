@@ -3,6 +3,8 @@
   "extends": ["github>lightwell-experience/renovate-config:java-remediated#1.0.2"],
   "enabledManagers": ["custom.regex"],
   "dependencyDashboard": false,
+  "prHourlyLimit": 0,
+  "prConcurrentLimit": 0,
   "labels": ["lightwell"],
   "prBodyColumns": ["Package", "Change"],
   "suppressNotifications": ["dependencyLookupWarnings"],
