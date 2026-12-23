@@ -4,6 +4,11 @@
   "enabledManagers": ["custom.regex"],
   "dependencyDashboard": false,
   "labels": ["lightwell"],
+  "prBodyColumns": ["Package", "Change"],
+  "suppressNotifications": ["dependencyLookupWarnings"],
+  "prBodyNotes": [
+    "Lightwell builds are Red Hat rebuilds of the same upstream version, with security fixes backported, so the version number changes only by its `rhlw` suffix. Red Hat's advisories list the CVEs each build fixes: https://packages.redhat.com/api/pulp-content/public-lightwell-demo/osv/java/remediated/"
+  ],
   "customManagers": [
     {
       "customType": "regex",
